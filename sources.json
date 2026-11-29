@@ -44,8 +44,8 @@
         "Initial release"
       ]
     },
-    "_tags": [],
-    "_installUrl": "https://codeberg.org/GrayjayPlugins/grayjay-plugin-3speak/raw/branch/main/grayjay-plugin-3speak-config.json"
+    "_installUrl": "https://codeberg.org/GrayjayPlugins/grayjay-plugin-3speak/raw/branch/main/grayjay-plugin-3speak-config.json",
+    "_tags": []
   },
   {
     "_tags": [
@@ -1390,12 +1390,12 @@
       "kms.corridordigital.com",
       "images-b.corridordigital.com"
     ],
-    "_tags": [],
     "_installUrl": "https://raw.githubusercontent.com/GenericUsernameIsNotAvailable/grayjay-corridor-digital/main/CorridorConfig.json",
     "_feeds": {
       "commits": "https://github.com/GenericUsernameIsNotAvailable/grayjay-corridor-digital/commits/main.atom",
       "releases": "https://github.com/GenericUsernameIsNotAvailable/grayjay-corridor-digital/releases.atom"
-    }
+    },
+    "_tags": []
   },
   {
     "_tags": [
@@ -1496,12 +1496,12 @@
     "authorUrl": "https://futo.tech",
     "platformUrl": "https://crunchyroll.com",
     "sourceUrl": "https://plugins.grayjay.app/Crunchyroll/CrunchyrollConfig.json",
-    "scriptUrl": "./CrunchyrollScript.js",
+    "scriptUrl": "./CrunchyrollScript.b954685a862777b0333849e81290acdaebc66af4d3b1e02c97aa4cfa07f9562c.js",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/crunchyroll",
-    "version": 19,
-    "iconUrl": "./CrunchyrollIcon.png",
+    "version": 20,
+    "iconUrl": "./CrunchyrollIcon.69ca5ccebe3a02e90aabc3be196fd7fba9ff4ab7a3b64cbed66383c84ff938c9.png",
     "id": "9bb33039-8580-48d4-9849-21319ae845a4",
-    "scriptSignature": "p26bLErmR04unQbiT8AeK5pp1XYL/hhsawHhh/tQ0jROol4bywliyKf8sYPI7MrpDS/5tSm/ZEfkRgVIBsO6xLZI6/OLNqmCgXEDG9SHD09TKtS3yos9/PkL9+FaDo0bnKGHPUp6c94sLqIr0MHp7qbewVSif9cR3bjcivzlUKKWt2aIhhGx+zNs44shlgRiZ6vIcbdJO+ptBiNwmF5Sse8rbprCaXskCw1UFmdyxsJjqa05+V5QFfznpR+IRqbJRW3nDJiv/+qAAEz0RL+Vghy9TSkxnjfQ7Km1m2ZcAgzl4mTEkD+fUwjRkwXioyiosKg3p5hPvBakkPEqKzmSSA==",
+    "scriptSignature": "p1wY4BXb8TMuck93eVe9x6fPQhrKPHqwK6XwA3pEA1ZDvlawejIoa6MlM4mW7O51P6Jr2lxni3UKPZg/SzrzJqJYs5MbSIf6MQoHYkzpmY/ZJ17NwiaGpzg21yf9UKGOR642av4RCPkXj5+fiCNyaNJNVZmpXuSfaU0Lu3HJfEav+GLsQSXfSR6VTaJk3LxfveHKsG/sFoMYQ5nGhCOSoKj5dvgLAkAVjwVVhesA7fDhxjoi3bCX/m5001n0Pdins0h64WsQ5ivjk2nnTEimp+jKo5CO5GCvxPNBYVfxGVw1KKJZpeb/GjhWmLFw8KTvCa8smKaceWqIlBkw+/iZGA==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "packages": [
       "Http",
@@ -1677,6 +1677,9 @@
         "Fix: Error when opening an episode that has not aired yet;",
         "Improvement: Show upcoming episodes as planned on desktop;",
         "Improvement: Show unavailable episodes as locked or hide them, following the premium content setting;"
+      ],
+      "20": [
+        "Feature: Sync watch history and resume positions from your Crunchyroll account (turn on Sync Remote History in the source settings);"
       ]
     },
     "_tags": [
@@ -7144,12 +7147,12 @@
       "pump.mypinata.cloud",
       "ipfs.io"
     ],
-    "_tags": [],
     "_installUrl": "https://raw.githubusercontent.com/canardleteer/grayjay-pumpfun/main/PumpFunConfig.json",
     "_feeds": {
       "commits": "https://github.com/canardleteer/grayjay-pumpfun/commits/main.atom",
       "releases": "https://github.com/canardleteer/grayjay-pumpfun/releases.atom"
-    }
+    },
+    "_tags": []
   },
   {
     "_tags": [
@@ -7906,12 +7909,12 @@
         "default": "true"
       }
     ],
-    "_tags": [],
     "_installUrl": "https://raw.githubusercontent.com/fabianL1310/grayjay-source-srf-sport/refs/heads/main/config.json",
     "_feeds": {
       "commits": "https://github.com/fabianL1310/grayjay-source-srf-sport/commits/main.atom",
       "releases": "https://github.com/fabianL1310/grayjay-source-srf-sport/releases.atom"
-    }
+    },
+    "_tags": []
   },
   {
     "name": "Sample",
@@ -8737,10 +8740,10 @@
     "sourceUrl": "https://raw.githubusercontent.com/b-risk/grayjay-trilogy-plus/refs/heads/main/TrilogyPlusConfig.json",
     "scriptUrl": "./TrilogyPlusScript.js",
     "repositoryUrl": "https://github.com/b-risk/grayjay-trilogy-plus",
-    "version": 6,
+    "version": 7,
     "iconUrl": "./TrilogyPlusIcon.png",
     "id": "ca4747c0-7fff-4909-a448-545f54e7f8ee",
-    "scriptSignature": "MEgL9diwe16TnJhUgH6qLeIT9Pm/OuKPgt9e9kG5RkFx0TCsZ7iAJdaGeBIbEZnedD0DHvJ8E45BsEKMoeVMszoK/c73idHs2780IJQZ9BjFY3rXOjG5aSPVAXhI2oOZVGSjlT4c6Iemqut6n4w/DNnPgfNNH4x5pg3R3K2gbLKPcJXqo2U79mx5jto1dRpxBOZZhAgC9FhWoGKmhofFTaSIIULt0JV1ix+yUaJR8Peg87tQNuy9eo+ooRsYdIiWpTGgYvwIaIIA/cI1LPO+P18FF9e1Gd1TrcncBD4vsZmtYW9GHi9mLWZ7pSxF9NqwS+dqVXamHfptLLiQHypvcg==",
+    "scriptSignature": "khXhwfS05tER24tIiLS3bbjE/aZRfnsgJjTYa5C9cn44TmXDxONR+O7MmWq2NeJ/XYn8zfyQCDUoV5wUYd/ptM/2S3ug5h6TB944IXSfeooRuXt8zwImTLdCMYjYXLWSvitmfmo4SJt8YiYfEMOdlsCNnbA/77azVb122gBHfGgF42tG1ItdxqZ/J3hAc0kpKd7p8iu67XSJHfOruMrMH8py05/IyrocCRYIyYJcSboXEW2RbHQZslIvgN0q9HOXheDBTjrz8y1WCKdTdXOqd873tNHjHeH+EP9h6anePibZSd2sZwRElwJAxNJs4wFvMJ4t+AxauF4+k3NyO+ip1A==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwZvsFJWq+NS4z6Ymcsk8L4JcpbCheaQb2XKjfdz1sEEp4evgsVVFWPW1PcoF+KHwkxkoeqEyH6xwTzF083E4H1xHpt3hZzkZGlyLbFNE/zykpZ6CebuYwV0tIQeciUe4k/sASIW88COEpr4cP1L4PnpsQVgBYHbSDWC8184TZn4a2aBokmuEuOAIp1S3j9SDV2bxwv8i20E62ziybn9LpKQqrXf1wzXw90ZQWMx8ew4vbYCGsJszg4L9PE1CcahRlX5yqlyduh6SWii7+MgtA5GFrKnsWSPfO4Lq6A/t1o12yaqaPyqNu9GDfGsW7LajsPTVIQsM4E6YVzMMofSs3QIDAQAB",
     "packages": [
       "Http",
@@ -8761,13 +8764,12 @@
     ],
     "authentication": {
       "loginUrl": "https://www.trilogyplus.com/login",
+      "completionUrl": "https://www.trilogyplus.com/browse?*",
       "cookiesToFind": [
         "_session",
         "__cf_bm"
       ],
-      "headersToFind": [
-        "Authorization"
-      ],
+      "headersToFind": [],
       "userAgent": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.230 Mobile Safari/537.36"
     },
     "captcha": {
@@ -8822,6 +8824,14 @@
       ],
       "6": [
         "Fixed login flow: removed domainHeadersToFind that was blocking header capture"
+      ],
+      "7": [
+        "Fixed several login issues",
+        "The Trilogy Plus channel now lists every uncategorized video via site search instead of the limited new releases section",
+        "Fixed series and playlists",
+        "Fixed search result pagination",
+        "Fixed the playlists tab for the Trilogy Plus channel",
+        "Playlists without a thumbnail fall back to the platform banner"
       ]
     },
     "_installUrl": "https://raw.githubusercontent.com/b-risk/grayjay-trilogy-plus/refs/heads/main/TrilogyPlusConfig.json",
@@ -8983,9 +8993,9 @@
     "authorUrl": "https://futo.tech",
     "sourceUrl": "https://plugins.grayjay.app/Twitch/TwitchConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/twitch",
-    "scriptUrl": "./TwitchScript.js",
-    "version": 38,
-    "iconUrl": "./twitch.png",
+    "scriptUrl": "./TwitchScript.81437759b0c61679de5d2f8cfbae6c0350d70d70bb1f42811de746804dbce53f.js",
+    "version": 39,
+    "iconUrl": "./twitch.f8d3fff87e15ec9a5187973bf95c405ec7e971bdba7dd63b697994847d028018.png",
     "id": "c0f315f9-0992-4508-a061-f2738724c331",
     "packages": [
       "Http"
@@ -9005,7 +9015,7 @@
       "maintained",
       "working"
     ],
-    "scriptSignature": "negHItfsHNwXV5Da46+D0evxgu3gLht5MsQ0/kGuiVT2jga6naPuOw7EYbLA0iJeBH5ZMOd4L0WEQVutSrcrkGBC7Mk+mpb03AB0EfWQKDecnd8kRNYpxglIrpflAm3i6nm1gBZh3CvFr5PQSw8Hv5UkkTiwBWGgVPMQ7UzaTINtxuevbr68ZphsTZ03I6dqvFZitgQzHAEV0dnpwnP+Y7sBKPrUNJgydM2Pq8DzE/qiEJwGDJ+8Jzs5Fgco41Svv3ELRD0rY1MBswUc74TvpSpwN3ykBsWfMznxBe3nlfD9UgzQQVZzTcXReeZQLL60TXW2ccqKA89sFIJX6SOEJQ==",
+    "scriptSignature": "K+JsknGILhhNqosj2bPjXomDWnp5xrGUFKunqjSTbOEUOzQNdfnCL3L7Y+bNI4CbCaXidgya29sasfl/J6iyQ/Jy/wFHVNVRkAPGqK2Ce4uilko4m2VJD0vTBHi/PDhHoJuqhvmTQi12irSy6lG63EQ1dC34x+KC5PNPx/yfK61T6PaY/gW7KhvXjRzPABq2NPw6dum6NgdaiQFxIFzBRJ3er4WXTqlSQMiXfuWidWra0uk58FYs4oQICU1PSkBsF4GSN7N23ZXjKaJLrQtoaz9fHhQ5v/MjPMs00/B3FDg/+4arEFmAKyuKanwke5WXBx8QX+o+z50Rv+WI32xisA==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/twitch/-/commits/master?format=atom"
@@ -9083,6 +9093,9 @@
       }
     ],
     "changelog": {
+      "39": [
+        "Fix: Search no longer fails when Twitch cannot load the top clip of a channel in the results;"
+      ],
       "38": [
         "Fix: Channel and subscription feeds no longer fail when Twitch's clips request errors, and channel clips keep loading page after page;",
         "Fix: Channel feeds stop at the end instead of requesting empty pages when a channel hides its clips from discovery;",
@@ -9232,11 +9245,11 @@
     "sourceUrl": "https://raw.githubusercontent.com/jigglenilly/grayjay-vaughnlive/main/VaughnLiveConfig.json",
     "repositoryUrl": "https://github.com/jigglenilly/grayjay-vaughnlive",
     "scriptUrl": "./VaughnLiveScript.js",
-    "version": 7,
+    "version": 8,
     "iconUrl": "./VaughnLiveIcon.png",
     "id": "a3e5e2d9-8a86-4704-be0e-c32bca484265",
-    "scriptSignature": "",
-    "scriptPublicKey": "",
+    "scriptSignature": "Z0pF2hLa9QYgLNuqyxV35B/iaxHMvkG7garACztLR+n0AXobqbFjCuEEDxtbdCjjA4yz4PYlwIMXdpTzb/nKRbH+PFQhiYTt9NMZNTbkcQg1ByK83fuz7+oeyuy+EYG5hQPEIq1WAtjkaw85BBVKtTc52g8zNHsBklhakTDfsFPE7aTNQxE/HwPicEr4bOy74Ba4nMCCB8E4fO4GkTn8I9KmgOaQvr99V5JaGlkTymMBuJVKZBybNCdgf0YCjkzFGnU2qmrryeOGobwJYZbrEIa91XaVU3LqsFVujm+xPgl2YB1Aa9PDUzT4LBsK3co0OwbQ0FIWDNr7LW0znerWJA==",
+    "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAskf0B/upJL3LDwRqYwMi6hZYxnS3vCRBOCq7CQxZm27QmgRgYUbOMFoyKqeIscgyJ6Pu2k89BPhzGy5VJhV6b2HWsXkc1r38y4xgqRfpQLMN1iHhwdgbier1JRDs5RXv+sEVgktc3Zlna8/mlOp73YgZRYbW9ZBF91PtlUpiuMMV44szI2sbWao88fOcyVjHOG7SqPfX2+AGUvVVFE63Hm7Nfmg8PV+0hgx3WYK0AMCtbFcHzQmolCEjxmeQLlGMK2bHlBE7gBkqT3KAE/0dIZHx2wNVQivYkBuzKsP09xxfBZTU7WEJEfBrI+3s7e9odvV+3s5UC96hsrmgieCiwQIDAQAB",
     "packages": [
       "Http"
     ],
@@ -9284,14 +9297,17 @@
         "Quiet channels skip half-loaded streams so they don't stall",
         "You can switch between the main and backup stream if one acts up",
         "Chat connects to the right server for every channel"
+      ],
+      "8": [
+        "Added a plugin signature so Grayjay can verify future updates come from us."
       ]
     },
-    "_tags": [],
     "_installUrl": "https://raw.githubusercontent.com/jigglenilly/grayjay-vaughnlive/main/VaughnLiveConfig.json",
     "_feeds": {
       "commits": "https://github.com/jigglenilly/grayjay-vaughnlive/commits/main.atom",
       "releases": "https://github.com/jigglenilly/grayjay-vaughnlive/releases.atom"
-    }
+    },
+    "_tags": []
   },
   {
     "name": "VidLii",
@@ -9832,9 +9848,9 @@
     "authorUrl": "https://futo.org",
     "sourceUrl": "https://plugins.grayjay.app/Youtube/YoutubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/youtube",
-    "scriptUrl": "./YoutubeScript.js",
-    "version": 371,
-    "iconUrl": "./youtube.png",
+    "scriptUrl": "./YoutubeScript.797ed3364fc9de901a3415e2dc598e49e022307647bcd21135d8fa8ab45c09de.js",
+    "version": 375,
+    "iconUrl": "./youtube.4777b7ac11928da8f2171ca47b3ed1bc38058d862e211116cf0db5ca32db7ec8.png",
     "id": "35ae969a-a7db-11ed-afa1-0242ac120002",
     "packages": [
       "Http",
@@ -9868,7 +9884,7 @@
       "maintained",
       "working"
     ],
-    "scriptSignature": "ZLQt2y96QjBe1njzRMCcZjxfVWKC+FUeV1ulzXk9hrGfqjWmV7VKVDwFuTeXbPPOnX+VlFCHZfMRmHhDjF4I3uCjqtbqFSG+1e590MXp27EaI8a/MOAkkFSz/KXYMMrV4ksp+cDPqTZtaQIuhf6eMN54LBQ3P2PcC57L6u+yGgvsALpemXSF8DUNKpSqJwcmW4Ftv8BcB1I6TVl2xq6kj1azQVCjUvSsLmnmYyk4CZMgThMXIO4TIRoZFvn5ELyJheEiE4KndkkgRBxhaWS3HI7qUSSLDI8e4e+Zb0At6evP6k4vbA0uSRhprhfn1y6TUoGNtPXGn7HTzra8D2XcNA==",
+    "scriptSignature": "cTg2j2dYOKgt79RpvQqzC0diUIt23ThAtxjSzm4XAyCxKJd368jJsA6MO1qfHArvud5vaF6CzBwzRZmp/YnTHiqe9VIhdVxTN+IzKIJgO/DtetjQDeExcDqBGFhC/fv2p8hvFKxe5u2BuMWY669B5bbqUACzswp7MpqTBuK1is9fXdyvJzOdCx6DWBkQOHFYNZRVR74fhX7WfaEPbZVxWQIhT21pfs8AS7JqqiVGHMbJ79Tsn5CSTy30yoSwQ6anIOf9e++U9iET+YWSz2VnC7YItRR1v8woIV8jpgPG/xh1W5fnZ8VvOqE9D+oSz3aZXBi4J191O202qr+QjRimDw==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/youtube/-/commits/master?format=atom"
@@ -9968,9 +9984,23 @@
         "default": "false"
       },
       {
+        "variable": "preferThumbnailSources",
+        "name": "Prefer Thumbnail Sources",
+        "description": "For testing: try low-resolution video with audio before other sources. Uses Android streams when the existing player response has none.",
+        "type": "Boolean",
+        "default": "false"
+      },
+      {
         "variable": "useTvSamsung",
         "name": "Enable Samsung TV Streams",
         "description": "Attempts to use Samsung TV streams if available, may be smoother experience. May not always be available.",
+        "type": "Boolean",
+        "default": "true"
+      },
+      {
+        "variable": "useIOSProducer",
+        "name": "Enable iOS Producer Streams",
+        "description": "Attempts to use anonymous iOS Producer streams if available (H.264 video and AAC audio). May not always be available.",
         "type": "Boolean",
         "default": "true"
       },
@@ -10289,6 +10319,16 @@
     },
     "primaryClaimFieldType": 1,
     "changelog": {
+      "375": [
+        "Fix: Playback attestation in the desktop browser"
+      ],
+      "374": [
+        "Feature: Fallback Thumbnail Sources"
+      ],
+      "373": [
+        "Feature: iOS Producer sources support",
+        "Improvement: Reduce required requests for sources"
+      ],
       "371": [
         "Feature: SamsungTV sources support",
         "Feature: Batch source-checking, speed up video loads",
@@ -10769,11 +10809,11 @@
     "platformUrl": "https://youtube.com",
     "sourceUrl": "https://plugins.grayjay.app/YoutubeUnstable/YoutubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/youtube",
-    "scriptUrl": "./YoutubeScript.5a233e5ceb1a1f157c8a2335505e39716aeb12862447b8400658c724c75b023d.js",
-    "version": 373,
+    "scriptUrl": "./YoutubeScript.797ed3364fc9de901a3415e2dc598e49e022307647bcd21135d8fa8ab45c09de.js",
+    "version": 375,
     "iconUrl": "./youtubeAlt.4f5ee601b7e80d57496fa225c0208eea31d3b7d0c3fbe41247202692355b6937.png",
     "id": "35ae969a-a7db-11ed-afa1-0242ac120003",
-    "scriptSignature": "CWpxSvavfXUHfCInRD6juLaU6U4GaW+X0M2dq29hZf6KGyMWLoiYKzG4VFuxRJmeMdNOuMsgF/v7y7u44BBP4W5VNzaiARsJEuUaSRjHgIt0N+VzwXln2TLU5NdtMitUjTR6GqEoT5sCMbZbsokL2/qla2vK9M/YkNZakn7J2uk6KOOQUDOFFiZfNQK4RVa8m9u1LMq+vjSEJUJ7o8aORlOjnIQhrXX3Nln6+nUl47kAWGe5zZpvPaVaoW/gzA7VRi1qzVVjp3DogrcxBforaPL36/UMbKam4jSujlGhkBqYBxWOyirXUSM6HngujBx//C7DZqtR9MCtt1rK/FGshA==",
+    "scriptSignature": "cTg2j2dYOKgt79RpvQqzC0diUIt23ThAtxjSzm4XAyCxKJd368jJsA6MO1qfHArvud5vaF6CzBwzRZmp/YnTHiqe9VIhdVxTN+IzKIJgO/DtetjQDeExcDqBGFhC/fv2p8hvFKxe5u2BuMWY669B5bbqUACzswp7MpqTBuK1is9fXdyvJzOdCx6DWBkQOHFYNZRVR74fhX7WfaEPbZVxWQIhT21pfs8AS7JqqiVGHMbJ79Tsn5CSTy30yoSwQ6anIOf9e++U9iET+YWSz2VnC7YItRR1v8woIV8jpgPG/xh1W5fnZ8VvOqE9D+oSz3aZXBi4J191O202qr+QjRimDw==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "packages": [
       "Http",
@@ -10871,6 +10911,13 @@
         "variable": "allowMemberContent",
         "name": "Allow Member Content",
         "description": "Allow listing of member content (will prefix \"[MEMBER]\")",
+        "type": "Boolean",
+        "default": "false"
+      },
+      {
+        "variable": "preferThumbnailSources",
+        "name": "Prefer Thumbnail Sources",
+        "description": "For testing: try low-resolution video with audio before other sources. Uses Android streams when the existing player response has none.",
         "type": "Boolean",
         "default": "false"
       },
@@ -11226,6 +11273,12 @@
     ],
     "primaryClaimFieldType": 1,
     "changelog": {
+      "375": [
+        "Fix: Playback attestation in the desktop browser"
+      ],
+      "374": [
+        "Feature: Fallback Thumbnail Sources"
+      ],
       "373": [
         "Feature: iOS Producer sources support",
         "Improvement: Reduce required requests for sources"
@@ -12402,8 +12455,8 @@
         "Initial version"
       ]
     },
-    "_tags": [],
-    "_installUrl": "https://rocketgit.com/user/wevidiGrayjayPlugin/wevidiGrayjayPlugin/source/tree/branch/raw/blob_download/grayjay-plugin-wevidi-config.json"
+    "_installUrl": "https://rocketgit.com/user/wevidiGrayjayPlugin/wevidiGrayjayPlugin/source/tree/branch/raw/blob_download/grayjay-plugin-wevidi-config.json",
+    "_tags": []
   },
   {
     "name": "xboxclips",
