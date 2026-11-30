@@ -9476,101 +9476,100 @@
   {
     "_tags": [
       "unofficial",
-      "unmaintained",
-      "working",
-      "archived"
+      "working"
     ],
     "name": "X",
     "platformUrl": "https://x.com/",
-    "description": "X (Twitter) is a social networking and microblogging platform where users can post and interact",
+    "description": "X (Twitter) via Nitter",
     "author": "Freeb",
     "authorUrl": "https://github.com/b-risk",
-    "sourceUrl": "https://raw.githubusercontent.com/b-risk/Grayjay-X/refs/heads/main/Grayjay%20X/XConfig.json",
+    "sourceUrl": "https://raw.githubusercontent.com/b-risk/Grayjay-X/refs/heads/main/XConfig.json",
     "scriptUrl": "./XScript.js",
     "repositoryUrl": "https://github.com/b-risk/Grayjay-X",
-    "version": 1,
+    "version": 18,
     "iconUrl": "./Imgs/XIcon.png",
     "id": "79493455-7ec6-4a7e-943d-95e022ef2fdc",
-    "scriptSignature": "",
-    "scriptPublicKey": "",
+    "scriptSignature": "MaNzGHTh8LSZ5NbEK0wGnnPCkH4vGtQiG7x9ys8UwriRrxPeKf4gvz5LJ/cCVmUoFYb/4BhHBIIQctIwd0fSaMHPGo4dpJTJ5qDQtMig9LB7t1MF2fMghoavGn3cKzTobKa6rEia8jGbZy3UDk9P33dy0n4HDy+Oz3u99kmuPlvRU6t4Hw+TISvYbqjlrQXLOqJFVTGodTE6OjSE5gyJUJg0MNW462lu92/EmDeCufcsuQS3B6bbyk9QWMIbkvJjBEd59tfLx4Q3O4cNZrGNJdLG4Hhtgc+4cKR9TK0iZXX8aAQNrcJz09gaxmjB/8rgfT6hxvpZT405RLTf8eClww==",
+    "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtsCplGhweoSLXGMbb6mhluKigHqpvYJqjqYuG+VUlN2p0IxV18/LtZeD4v1YIsvD7i7FDOyturLAGQAoge1hNDVFWCNe18scU5XznuwXaF4vGBKeTQv1V4itob0kcqdmetuZopN0LvK/v0uyTHF5AP5FJQ16evddzotQScgd0z/FNR1pHvj+JuaN9LccONNoxbOwj5QHQF+aK5mtBNOc4yoKDbXOWhIcNiy7+4mwMCRCARACscsemhekAxhmKkSILHJ6gU1nFZbPOEp+BBH6DzjOMebf62zTB5ULJWYR5dWJaOrnfFZyLc9siYVib32LObA8pexYZHibqyr+z+tV5QIDAQAB",
+    "captcha": {
+      "userAgent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.200 Mobile Safari/537.36",
+      "captchaUrl": null,
+      "cookiesToFind": [
+        "cf_clearance"
+      ],
+      "headersToFind": []
+    },
+    "captchaDesktop": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+      "useMobileEmulation": false,
+      "captchaUrl": null,
+      "cookiesToFind": [
+        "cf_clearance"
+      ],
+      "headersToFind": []
+    },
     "packages": [
       "Http",
-      "Utilities",
       "DOMParser"
     ],
     "allowEval": false,
-    "allowAllHttpHeaderAccess": false,
     "allowUrls": [
-      ".nitter.net",
-      ".nitter.catsarch.com",
-      ".nitter.tiekoetter.com",
-      ".nuku.trabun.org",
-      ".xcancel.com",
-      ".lightbrd.com",
-      ".nitter.space",
-      ".nitter.poast.org",
-      ".nitter.privacyredirect.com",
-      ".nitter.kareem.one",
-      ".twimg.com",
-      ".x.com",
-      ".twitter.com"
+      "everywhere"
     ],
     "settings": [
       {
         "variable": "instanceHeader",
         "name": "Nitter Instance",
-        "description": "Nitter is a privacy-friendly alternative front-end for X/Twitter.\n\nSelect the instance you'd like to use.\n\nInstance health status available at https://status.d420.de",
+        "description": "Nitter is a privacy-friendly alternative front-end for X/Twitter.\n\nSelect the instance you'd like to use.\n\nThe plugin automatically prefers instances that respond and falls back to others when one is rate-limited or blocked.\n\nInstance health: https://status.d420.de",
         "type": "Header"
       },
       {
         "variable": "nitterInstance",
         "name": "Preferred Instance",
-        "description": "Choose which Nitter instance to use for fetching X/Twitter content",
+        "description": "Choose which Nitter instance to use for fetching X/Twitter content.\n\nInstance health: https://status.d420.de",
         "type": "Dropdown",
         "default": "0",
         "options": [
-          "nitter.net",
+          "nitter.mie.foundation",
+          "nohup.cz",
+          "nitter.ip6arpa.uk",
+          "nitter.netbub.com",
           "nitter.catsarch.com",
           "nitter.tiekoetter.com",
-          "nuku.trabun.org",
-          "xcancel.com",
-          "lightbrd.com",
-          "nitter.space",
-          "nitter.poast.org",
-          "nitter.privacyredirect.com",
           "nitter.kareem.one"
         ]
       },
       {
-        "variable": "homeHeader",
-        "name": "Home Feed",
-        "description": "Source for the home feed",
-        "type": "Header"
+        "variable": "mediaOnly",
+        "name": "Media-only channel feed",
+        "description": "When browsing a user profile, show only tweets with video or images.",
+        "type": "Boolean",
+        "default": "true"
       },
       {
-        "variable": "homeFeedSource",
-        "name": "Home Feed Type",
-        "description": "Select your preferred source for the home feed",
-        "type": "Dropdown",
-        "default": "0",
-        "options": [
-          "Trending / Explore",
-          "Latest Tweets"
-        ]
+        "variable": "searchVideosOnly",
+        "name": "Search: videos only",
+        "description": "When searching, return only tweets that contain videos.",
+        "type": "Boolean",
+        "default": "false"
       }
     ],
     "changelog": {
       "1": [
-        "Initial release",
-        "Support for browsing user profiles and tweets via Nitter",
-        "Video detection and playback support",
-        "Configurable Nitter instance selection",
-        "Mixed feed with posts and videos"
+        "Initial release"
+      ],
+      "2": [
+        "Rewrote to scrape Nitter HTML; fixed all broken methods; multi-instance support"
+      ],
+      "3": [
+        "CaptchaRequiredException on bot detection; VideoPager for search/channel results; multi-UA fallback"
+      ],
+      "17": [
+        "Anubis challenges are now solved automatically in the background (no captcha prompt)",
+        "Instances are ranked automatically by how open they are; rate-limited instances are skipped instead of failing the request",
+        "Fixed the captcha window never closing after solving (it required cookies from all instances at once)",
+        "Fixed replies on comments showing an empty 'Replies' page"
       ]
-    },
-    "_feeds": {
-      "commits": "https://github.com/b-risk/Grayjay-X/commits/main.atom",
-      "releases": "https://github.com/b-risk/Grayjay-X/releases.atom"
     }
   },
   {
