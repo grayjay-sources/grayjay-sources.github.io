@@ -23,13 +23,12 @@ jobs:
         with:
           app_id: ${{ secrets.APP_ID }}
           private_key: ${{ secrets.APP_PRIVATE_KEY }}
-      - name: Checkout code
+      - name: Checkout PR code
         uses: actions/checkout@main
         with:
           fetch-depth: 0
-          ref: ${{ github.event.pull_request.head.ref || github.head_ref || github.ref }}
-          repository: ${{ github.event.pull_request.head.repo.full_name || github.head_ref.repo.full_name || github.ref.repo.full_name }}
-          token: ${{ steps.create_token.outputs.token || secrets.WORKFLOW_TOKEN }}
+          # pull_request runs in the lower-privilege fork-safe context
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Super-linter
         continue-on-error: true
         uses: super-linter/super-linter@main
