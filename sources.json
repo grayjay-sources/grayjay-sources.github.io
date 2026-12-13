@@ -2139,10 +2139,10 @@
     "sourceUrl": "https://raw.githubusercontent.com/TheColorman/grayjay-plugin-drtv/refs/heads/main/DRTVConfig.json",
     "repositoryUrl": "https://github.com/TheColorman/grayjay-plugin-drtv",
     "scriptUrl": "./dist/bundle.js",
-    "version": 1,
+    "version": 3,
     "iconUrl": "./DRTVIcon.png",
     "id": "5fdac826-a7ce-4f90-ba26-d00cde1e0567",
-    "scriptSignature": "RD5wfdq4PfZRiwERX30tQc9ESzf7RX8uARqghhmPzFbYyUyi3FhJTtmKN0tvpmplMiOogxAgrIUYO+EqtDJnmzMDkgPFwhJ8sGOWXVZ0V+GDotOVzeIu8RdlM+oypjseqcXwsQ7UX+IRudFU3EuusgFF9aJejayZte4/ge3fWggg+T/LT+tw4Z/xiEbh/XI41lkgM54k2TlCzOMS9loxLBiZyH/yB87DUTlAjY91a1c8L+kfSpdPGd5Xxjqqy+ToOyYzXC5iWdDzkAA7xigGz/VSVOIs5s4tAuoWsoLVfZ8cOyqIrF00/KlaT22FT6njY4NbiiEiZ8pc7jko9QLXdAt6w1ajt2O6/IuCCdpE49lC70MYM+uLOODxrOTgSJunZQJJgn2IyGGNIMF/A5Ov1fVNht60ahiY894UV1Lyo2dy2DjE7Lv7h0IpciKaOIX8b1OKZzQrHJ793H7c5V2omxsGTf0Hsime5ZwwYhyoIm/VTnOhLdYjREYUJNxqbmxe",
+    "scriptSignature": "S5z1N0uZdW5ItWauNHjpFNb8/cTvXYf0VQkCbBGRdzVzDU2uEmKlFi6UZjIRHnBHHsRqWZqig3sqMmEvEPg9cDnyrYyD1cejNA53mLRUgC8b39mrJrfHUyrsDqRMQZR/kV14QpKUsVbAwBVM54RP05La+xehjF2JAqYwpmTDE82wXNnxuZiVUhn/ujCFHNEwPhSbYDpuWsgOHqcVgF6KMUwAymf7PFRTblzIhbk+LBpuodaYyUSLb7vtC2WEm4Zc9UcVTBV1pFUAXudaZUZXsZoetlYolJLsexm3tFgylhBEEF08a2UrO6wf6JRxTVYyiQqkJWqzlc6UYOX8VpNnptgPqJyhpFmPIXoNYKpemHSZxKtMCI5K+ab0mYzzR67bIwyOXiTFncf6FzQ62rT09yDIeHQeFZqOQ30x20wtb3aHrImYIv+iScKm4r5ik3HQsKSrDQoxPNYi3ZntIeMEystSrMfhdre9LMdpAhklec3VqLNWze8mfHLmjqZ6C2vW",
     "scriptPublicKey": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAxybSYz6Ia8GXZDyolNJow33MAHCzIFAqUHTDCf14e5WEhh01hWvKZJeq6E4VI+K0Di/zqwoLUsyA+qQHbuW9S6Y/3kdHhAv/jEsLn5vcH+pcK/+2KMuShoJtNt2lSY0Lp+Bjz52tXlLhxIEinK4NILHzJntiozkpMD2iQSHQGmiSRkNMWRl2CS37/Woarhk0dwzba43QdZINpFSGiyf0UVdaVLxxuyNN5yp915B8IJk8MDVrhJp4GVd//ewcS6Hg2kO/ARikVLoH+Rez/IPicm6hhEdRTu4gntS5Yl5ofWrD1Z2VMGSzNTgIXfXXT0Qm+1k4+zDjU2bkoHw2Bh3f1hUaSUDooIPpWXsHekoG9y+Mhzsk/j/DxmvQsF1gCBWsmPpQ496KwlRMVRmU4Rtf9YhjyU7JZQaixGfc69TZHmaZf7STFSJPvJqHX+0QQdIlLh+3VFFMIjeGjyxRmz1ajPR8sbVhPL+rlO8TTpHgNkE8jpmMjJcrWN5IpGcozl4dAgMBAAE=",
     "packages": [
       "Http"
@@ -2150,6 +2150,8 @@
     "allowEval": false,
     "allowUrls": [
       "dr.dk",
+      "api.drtv-platform.dr.dk",
+      "shain-api.drtv-platform.dr.dk",
       "production-cdn.dr-massive.com",
       "production-static.dr-massive.com",
       "prod95-cdn.dr-massive.com",
@@ -2160,7 +2162,20 @@
       "commits": "https://github.com/TheColorman/grayjay-plugin-drtv/commits/main.atom",
       "releases": "https://github.com/TheColorman/grayjay-plugin-drtv/releases.atom"
     },
-    "_tags": []
+    "_tags": [],
+    "authentication": {
+      "loginUrl": "https://www.dr.dk/drtv/serie/tva_358871",
+      "loginButton": ".account-btn",
+      "completionUrl": "https://api.drtv-platform.dr.dk/api/account?*",
+      "domainHeadersToFind": {
+        "api.drtv-platform.dr.dk": [
+          "authorization"
+        ]
+      },
+      "allowedDomains": [
+        "api.drtv-platform.dr.dk"
+      ]
+    }
   },
   {
     "name": "DTube",
@@ -2209,8 +2224,8 @@
     "authorUrl": "https://futo.tech",
     "sourceUrl": "https://plugins.grayjay.app/Dailymotion/DailymotionConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/dailymotion",
-    "scriptUrl": "./DailymotionScript.f784d26b25ecf8246c8e5757f83081196f86f6059779b2e0d24b95491ccadf3f.js",
-    "version": 41,
+    "scriptUrl": "./DailymotionScript.8c53ae516d43dff2f074dd239643a5448b5d40927e2eafbae9edca4775b38ead.js",
+    "version": 42,
     "iconUrl": "./DailymotionIcon.4957477c4af504b02007d99edd97ffc9f6b9fcc97b4caf84163b9810de162026.png",
     "id": "9c87e8db-e75d-48f4-afe5-2d203d4b95c5",
     "packages": [
@@ -2230,7 +2245,7 @@
       "maintained",
       "working"
     ],
-    "scriptSignature": "GUGERIPxIbzBEhlfzQD+mwzRvkzAY909bSbSbiygk0NPUv094/7j3JeY3zz/6aUmIyTQtt3neLj2Py5OBkyF/+BtsWi9iNdtDTB7UCnS4765RarLJPTnlxtXnoZy5j6m5nVMuMz81Or07uRbWZXoxSOH/JiMzquEoKdXXG/35M2exaEmlQyAvBzfQ+IHxSouqo3fp/1Ok2XGjQlCNe1T5u3dCcn8/cdWwvIpHDcfAaYAye3Yyxsxau9hlwwPigpNCX2fs7a0XhCrQZi67hsnIg7Ucj2W4UGnE+oy1tQpVAMRBcG0KdwodWpO6+BwFHW7+sNqvZQT6uUS/Ta86t0WDg==",
+    "scriptSignature": "MSGJnXFnKWKv4RVQqG0nuxW2Y3r5I25OSBJnZHGJhn7/MxpukMO41+enx9G8VQ4S7A4Hpv8uazbhH9F0qtbycVtl25id/5oNVWBWKAbGlMXYsf6Wm6E0Og/3+TN6aOZR830/xURBJPdAzWCXcgDZLWIfg2VXmwJ7mqWrXGtVFAhcY52WhtYKgotBWYVSTBMHrXqoMXWjHu8hEHZbj59fGW7/znEOhlO028NJKWq4BTjHfHQoZxQ6zXe0fP3vFK9jCNyPha6aTIsXYazlK5rtavnPu6d4py8wURA1p++wX7YTqwcXuviXWwILVaEw98/ONesQFpiSYOulztwBeCZNXw==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/dailymotion/-/commits/master?format=atom"
@@ -2578,9 +2593,36 @@
         ]
       },
       "cookiesToFind": [
-        "access_token_v2"
+        "access_token_v2",
+        "refresh_token_v2"
       ],
-      "userAgent": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.230 Mobile Safari/537.36"
+      "userAgent": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.230 Mobile Safari/537.36",
+      "credentials": {
+        "dailymotionRefreshToken": {
+          "kind": "cookie",
+          "domain": ".dailymotion.com",
+          "name": "refresh_token_v2",
+          "exchangeUrls": [
+            "https://oauth2.dailymotion.com/v2/token"
+          ]
+        },
+        "dailymotionAccessToken": {
+          "kind": "cookie",
+          "domain": ".dailymotion.com",
+          "name": "access_token_v2",
+          "exchangeUrls": [
+            "https://oauth2.dailymotion.com/v2/token"
+          ]
+        },
+        "dailymotionAuthorization": {
+          "kind": "header",
+          "domain": "api.dailymotion.com",
+          "name": "Authorization",
+          "exchangeUrls": [
+            "https://oauth2.dailymotion.com/v2/token"
+          ]
+        }
+      }
     },
     "changelog": {
       "27": [
@@ -2633,6 +2675,14 @@
       ],
       "41": [
         "Fix: Login not completing after signing in;"
+      ],
+      "42": [
+        "Fix: Home, videos, channels and playlists failing to load or coming back empty after a Dailymotion change;",
+        "Fix: Search returning no results, or the same unrelated videos for every query;",
+        "Fix: Search, home, shorts, channels, channel videos and playlists, your playlists and videos show an error message when Dailymotion fails, instead of loading empty;",
+        "Feature: Search inside a channel;",
+        "Improvement: Stay logged in after the 3-hour Dailymotion session expires, on app versions that support it;",
+        "Improvement: When the Dailymotion login can't be renewed, liked videos, favorites, recently watched, private playlists and the subscription and playlist imports show a message to log out and log in again, instead of coming back empty or failing with an HTTP error, on app versions that support it;"
       ]
     },
     "_installUrl": "https://plugins.grayjay.app/Dailymotion/DailymotionConfig.json"
@@ -5104,14 +5154,14 @@
       "commits": "https://github.com/nutstone/grayjay-manhuafast-plugin/commits/main.atom",
       "releases": "https://github.com/nutstone/grayjay-manhuafast-plugin/releases.atom"
     },
-    "name": "ManhuaFast",
-    "description": "Viewer for manhua sites (ManhuaFast / ManhuaUS)",
+    "name": "Manhua (ManhuaUS / ManhuaPlus)",
+    "description": "Follow manhua from ManhuaUS or ManhuaPlus. Chapters open on the site's page inside Grayjay.",
     "author": "nuthug",
     "authorUrl": "https://raw.githubusercontent.com/Nutstone/",
     "sourceUrl": "https://nutstone.github.io/grayjay-manhuafast-plugin/ManhuaFastConfig.json",
     "repositoryUrl": "https://github.com/nutstone/grayjay-manhuafast-plugin",
     "scriptUrl": "./ManhuaFastScript.js",
-    "version": 7,
+    "version": 19,
     "iconUrl": "./d7dfe5ef-4332-4ffa-b890-1b703d22ca0d.png",
     "id": "cd1dff4b-89d3-4326-8c8c-930da64cec5c",
     "scriptSignature": "",
@@ -5123,24 +5173,22 @@
     ],
     "allowEval": false,
     "allowUrls": [
-      "manhuafast.com",
-      "www.manhuafast.com",
-      "manhuafast.net",
-      "www.manhuafast.net",
       "manhuaus.com",
-      "www.manhuaus.com"
+      "www.manhuaus.com",
+      "manhuaplus.com",
+      "www.manhuaplus.com"
     ],
     "_installUrl": "https://nutstone.github.io/grayjay-manhuafast-plugin/ManhuaFastConfig.json",
     "settings": [
       {
-        "variable": "provider",
-        "name": "Provider",
-        "description": "Which site to use. Subscriptions follow this choice: each manga is looked up on the selected site (same name first, then by search) and falls back to its original site if not found there.",
+        "variable": "site",
+        "name": "Site",
+        "description": "Site used for Home and for searching manga. Subscriptions always load from the site they were made on.",
         "type": "Dropdown",
-        "default": "0",
+        "default": "1",
         "options": [
-          "ManhuaFast",
-          "ManhuaUS"
+          "ManhuaUS",
+          "ManhuaPlus"
         ]
       }
     ]
@@ -6287,9 +6335,9 @@
     "authorUrl": "https://futo.tech",
     "sourceUrl": "https://plugins.grayjay.app/PeerTube/PeerTubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/peertube",
-    "scriptUrl": "./PeerTubeScript.js",
-    "version": 27,
-    "iconUrl": "./peertube.png",
+    "scriptUrl": "./PeerTubeScript.ead123dc2a04ef525ecd8c657796511c08e70d049bf4370151061452abe24239.js",
+    "version": 28,
+    "iconUrl": "./peertube.029d16318979e962b2d01cea6a133da6dd621e8f9fa3b5827ca7aa6e76ba8942.png",
     "id": "1c291164-294c-4c2d-800d-7bc6d31d0019",
     "packages": [
       "Http"
@@ -6303,7 +6351,7 @@
       "maintained",
       "generator"
     ],
-    "scriptSignature": "UuIZPDuIzFu9aKwkHhscdrsQFUyHx6qGkgCPzvXFV3t70samRb12pWlMFJzq7mWKcFza0lNSBIRccskDoUpnCdsu34d7AhHA4ekOhNW4RxqKAXrkspwxeeVEg/+mo/lOePJJDGW6LfiVZnl4JH3PhUgruOn3CveAHp43qnZLS6hnSzyC3xyjIJxvvn69Yf8NSIhlUd/v0/rRYRQ0a484xhDDOTVJ/hO3ytTX9Kf45vzciTKnYGMl8fHRN1IOrR7LgWowCW40chCMQPW/VqJewfNBpufsNk/g2S+Aywtx22XfU48GkEoKFY+C1mE0HqHGYkg0Zfqwnsv+Iadp92DKYA==",
+    "scriptSignature": "JPQ4pxJRhtgPEI2W2gdesY9Iexp1/51JoiYnGFGySK7Mz6VMZ/X8teyRUNphOWT9BYnsAeOpRo41s56ftvtkKh+LXHt2wFJDcfCMXHyhu5psGk/cf7jHgSvNyYzBCFcElbUFRyGvjjriJ2hlgaRmKPCzQqX2ECrgZG0WF05lnB8++yI0BcDz5qhEtiJWTCe1eTou6SM/9Eio+B31g3lLAwTCwhWliPGEs8gsz0S+5JDsHvvm7hnCOoo1LqHiSgFIe8An8iGu1MeYyPL5apZ/RN2DeWj/Vdk6dygdUz06t0xBVJgwGtU5yxwmyT+i4wf73z8C3yXvUi1CKTXrC5j+Pg==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/peertube/-/commits/master?format=atom"
@@ -6702,6 +6750,18 @@
         "default": "false"
       },
       {
+        "variable": "aiUsagePolicy",
+        "name": "AI-generated content",
+        "description": "Hide videos based on the creator's AI declaration. Works on PeerTube 9.0+ instances and Sepia Search; older instances show all videos.",
+        "type": "Dropdown",
+        "default": "0",
+        "options": [
+          "Show all",
+          "Hide AI-generated videos",
+          "Hide videos with any AI content"
+        ]
+      },
+      {
         "variable": "AnalyticsHeader",
         "name": "Analytics",
         "description": "Viewing activity reporting",
@@ -6750,6 +6810,20 @@
       }
     ],
     "changelog": {
+      "28": [
+        "Fix: Missing video and playlist thumbnails on some PeerTube 9 instances;",
+        "Fix: Missing avatars and channel banners on some PeerTube 9 instances;",
+        "Fix: Low-resolution avatars on instances that list the largest image first;",
+        "Fix: Only the first replies of a comment loading on PeerTube 8.3+ instances;",
+        "Fix: Replies to replies not loading;",
+        "Feature: Setting to hide AI-generated videos on PeerTube 9 instances and Sepia Search;",
+        "Feature: AI usage search filter (PeerTube 9);",
+        "Feature: Show the creator's AI usage declaration in the video description (PeerTube 9);",
+        "Feature: Show the creator's commercial content declaration in the video description (PeerTube 9);",
+        "Feature: Recommendations come from the instance's recommendation engine on PeerTube 9;",
+        "Feature: Scheduled lives show their planned start date;",
+        "Sync known instances;"
+      ],
       "27": [
         "Improvement: Support PeerTube federated video redirect to origin instance;",
         "Improvement: Improve error handling for content details;",
@@ -9909,8 +9983,8 @@
     "authorUrl": "https://futo.org",
     "sourceUrl": "https://plugins.grayjay.app/Youtube/YoutubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/youtube",
-    "scriptUrl": "./YoutubeScript.9a402d50805d5ba92005b5be83bc08e0407c7137d80157e21e2bc3fd930ff0e4.js",
-    "version": 380,
+    "scriptUrl": "./YoutubeScript.101edcce0136472f327424bada55f64584f1dde67c7d2d75e84313d7350afa95.js",
+    "version": 383,
     "iconUrl": "./youtube.4777b7ac11928da8f2171ca47b3ed1bc38058d862e211116cf0db5ca32db7ec8.png",
     "id": "35ae969a-a7db-11ed-afa1-0242ac120002",
     "packages": [
@@ -9948,7 +10022,7 @@
       "maintained",
       "working"
     ],
-    "scriptSignature": "a8eOAYKwRIDJhAhrpM0bjlcii62vMjha8wD90qENKh1oMTOviqvzUVwEEyNqupfKDEWk/s85XKkZd+VwrLh1+cVRCG6o9x33QoXgWMGcX2OPX4wZnm3MM81ZQ4S/g7/C65oiEzGz4B1EWChX1j6C/9c2BSzvD2IrE+bhS+6lJmJ0ButVXm8jK7zb66fFmjpHcDh4qSijBs3xdaoKh1wlbs76Z+h85Xhb8I3NrwdypTtQ0t6zIeB0kojQmJa6F3pCKHwKsH2N+p11Dw5SCTibQfnwiUvbEkBdK3gyvuImpJsDK4rBlOK8pLUbyyQcgZAzZUV385asxooPsfe85kKxgA==",
+    "scriptSignature": "bNy2jdYEUa3G3SdtVRO94SNHIkmSPC6FrTHhmIkbOfo+pJF87NT/YBN1EHpP+iRiTrxTyO3IndtQWC7lXcZm4tWKxHF+tGrAcgW8MipPTIrgqG8UbXagqITBqD2IwbUHLvIlFl2BtEjxw3ELzg/q3iRdZivRiGGrEu51+ut+6zoVo2FYFJew7iQSMb84rGyn8z7qesZCIdKzKB1RbMnCk1C50gfzyghqUtmgE+T1si2a/IQ7XaaLjEVcyHBQsv/ohvgFXafc73V158KhQx6QK1FuktFvLqJtsWsVAz6+WYqHaqxx9Ydr/jsWZYd7T6ATzviUfzOPFe78RjIN6+RrHQ==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/youtube/-/commits/master?format=atom"
@@ -10429,6 +10503,9 @@
     },
     "primaryClaimFieldType": 1,
     "changelog": {
+      "383": [
+        "Fix: Prevent video playback errors when different YouTube player versions are loaded"
+      ],
       "380": [
         "Fix: Restore the previous YouTube news fallback in place of Gaming/Music; preserve Harbor Home and its setting"
       ],
@@ -10929,11 +11006,11 @@
     "platformUrl": "https://youtube.com",
     "sourceUrl": "https://plugins.grayjay.app/YoutubeUnstable/YoutubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/youtube",
-    "scriptUrl": "./YoutubeScript.ecd682ce9b0732a18f1ea3cd0ff8acb78980ec04844cfca8b3023f17ee803bd4.js",
-    "version": 381,
+    "scriptUrl": "./YoutubeScript.101edcce0136472f327424bada55f64584f1dde67c7d2d75e84313d7350afa95.js",
+    "version": 383,
     "iconUrl": "./youtubeAlt.4f5ee601b7e80d57496fa225c0208eea31d3b7d0c3fbe41247202692355b6937.png",
     "id": "35ae969a-a7db-11ed-afa1-0242ac120003",
-    "scriptSignature": "dbmn7fqaWA0LtkGEOLrhJUG8XB8kOhN8JItqUvcgn4vHoUERwBVOQb6ad476iEK/RymGPk/lSwIkxqxV65HRLmBjzGi01PmRNiJOd7G96UDAGi9HBp/Pb7gxzQGtKWQ9osFBCj+9rfr27RWfVTbByMoBlZsRzpG4n/3TossO2P9iBHkgBXLFHnVQprNdUe7X0njbXPTgpOvh5e3sZb4EXqW063cxAYWmfeDdwfa4H+9v04P2haWRd2OY0wtF4ghnF2MSMM9V3vNVgn0CvnoT/77SCBqq7f02c8wltKAtS6xTyv6xym7XLOhRrkOgpvqX3HxPajxTayv653MOmLZ3xA==",
+    "scriptSignature": "bNy2jdYEUa3G3SdtVRO94SNHIkmSPC6FrTHhmIkbOfo+pJF87NT/YBN1EHpP+iRiTrxTyO3IndtQWC7lXcZm4tWKxHF+tGrAcgW8MipPTIrgqG8UbXagqITBqD2IwbUHLvIlFl2BtEjxw3ELzg/q3iRdZivRiGGrEu51+ut+6zoVo2FYFJew7iQSMb84rGyn8z7qesZCIdKzKB1RbMnCk1C50gfzyghqUtmgE+T1si2a/IQ7XaaLjEVcyHBQsv/ohvgFXafc73V158KhQx6QK1FuktFvLqJtsWsVAz6+WYqHaqxx9Ydr/jsWZYd7T6ATzviUfzOPFe78RjIN6+RrHQ==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "packages": [
       "Http",
@@ -11442,6 +11519,9 @@
     ],
     "primaryClaimFieldType": 1,
     "changelog": {
+      "383": [
+        "Fix: Prevent video playback errors when different YouTube player versions are loaded"
+      ],
       "380": [
         "Fix: Restore the previous YouTube news fallback in place of Gaming/Music; preserve Harbor Home and its setting"
       ],
