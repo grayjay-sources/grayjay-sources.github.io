@@ -2162,7 +2162,6 @@
       "commits": "https://github.com/TheColorman/grayjay-plugin-drtv/commits/main.atom",
       "releases": "https://github.com/TheColorman/grayjay-plugin-drtv/releases.atom"
     },
-    "_tags": [],
     "authentication": {
       "loginUrl": "https://www.dr.dk/drtv/serie/tva_358871",
       "loginButton": ".account-btn",
@@ -2175,7 +2174,8 @@
       "allowedDomains": [
         "api.drtv-platform.dr.dk"
       ]
-    }
+    },
+    "_tags": []
   },
   {
     "name": "DTube",
@@ -6167,9 +6167,9 @@
     "authorUrl": "https://futo.tech",
     "sourceUrl": "https://plugins.grayjay.app/Patreon/PatreonConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/patreon",
-    "scriptUrl": "./PatreonScript.js",
-    "version": 30,
-    "iconUrl": "./patreon_logo.png",
+    "scriptUrl": "./PatreonScript.34fc99937a9b562fbc83ed704e124cafea0eae3544dae1c4b36b165adb28b64f.js",
+    "version": 31,
+    "iconUrl": "./patreon_logo.6f96cee9a473942c229f5f22706ec335830de40c603f4a60dfc24a99dc15e884.png",
     "id": "aac9e9f0-24b5-11ee-be56-0242ac120002",
     "packages": [
       "Http",
@@ -6186,7 +6186,7 @@
       "working",
       "paid content"
     ],
-    "scriptSignature": "LMNW4CwUH1+7gi6ultTSb+mhwLZmq/K+fmGXCoWTFfq9+Ef/HsRTTFp1Zl+OVsvH22kuXj8c+xr1coI7hveQsVRjQYvSqGAqw/5irpNImKl/KOUEUWgulZ4/znmn6UaIiXnChLVGGfF9HnV6pFmOAP7H3BMUytBXcHO7ZbYffK5XdVXzFfE+lWjV3UsXFxf+UxDwhAtUWAquyJT3oR1LMcUKyCbydSmYg/cJJQ7egLixpucjciOO1WgzfO+fz+jo4Qh9gZhKtfTIhZTNBI1QwRTqBpD9Whs6gFD/8Wb+YYTOTEji+7hAagzagsTvc7J8+sUR+KpYerVwMu6TuGKsOA==",
+    "scriptSignature": "IaqmWFOtgImWW/joKaBBKVBTzolrzLxurW7NfU+m2hYCiKAaozwp22jI/W5s+ZXH+lK5mhnj2WjjX2qBZiDCtrhVdxlOHVWwOYwH9OrjuhSJ5W9YrmGavK1Wts4Ib2p3ZLKQpSYfLLAtw3EsfSqDHdCpzQlqTcee5SB1bwdNSCszMLWKvnwx6uffBW/xbm4Q/NXmglOHpRoEqiJxtk+ctOKkkiHkhWmzWedqA6DgY+cxx+mjncojxJKva2urWzGQNOX+spcXpBJJopowh7/5ooJGs440h4NLy6hQOIUmWm2LhpCEARYiiVdK4UQ3casFg8kCtC2W5ftPrv1nE9zMiQ==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/patreon/-/commits/master?format=atom"
@@ -6260,6 +6260,12 @@
       }
     ],
     "changelog": {
+      "31": [
+        "Fix: Home showing no posts;",
+        "Fix: Video and audio post links without a title in the URL (patreon.com/posts/<id>) not opening;",
+        "Fix: Unsupported post types showing a generic error instead of a clear message;",
+        "Fix: Channel pages now show the actual error when Patreon's API fails;"
+      ],
       "30": [
         "Fix: Opening posts (video, audio, image, embed, members-only) on desktop;",
         "Fix: Comments failing to load;",
