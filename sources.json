@@ -3110,6 +3110,40 @@
     "_installUrl": "https://github.com/CodeQualIT/grayjay-source-deviantart/raw/master/DAConfig.json"
   },
   {
+    "name": "Direct URL",
+    "description": "Plays direct HTTP(S) video/audio links ending in common media file extensions (mp4, webm, mkv, mov, mp3, flac, m3u8, mpd, and more). Keep this source last so platform sources resolve their own links first.",
+    "author": "Lauri Nomme",
+    "authorUrl": "https://github.com/Lauri-Nomme",
+    "platformUrl": "https://github.com/Lauri-Nomme/grayjay-direct-url",
+    "sourceUrl": "https://lauri-nomme.github.io/grayjay-direct-url/DirectUrlConfig.json",
+    "repositoryUrl": "https://github.com/Lauri-Nomme/grayjay-direct-url",
+    "scriptUrl": "./DirectUrlScript.js",
+    "version": 1,
+    "iconUrl": "./icon.png",
+    "id": "23b795a9-715b-45c3-863f-492b9682b191",
+    "scriptSignature": "iGtjbmjv6fGkOGqZaAHZwQ1G1VPssC8vjMFZDTHlRzG6V0ar2C36JqURuJtNAcfSTTvOHTqY5nd8sdtYtBwrkQH2pBXvszrxjCJO4rTAhLJZVhI++dYVsC0PAWUMj21Y3jeBEBSoHGsYD3W0cEZnrf46UeckWZ0EDRCW5XRPB13A2qZaJfDtOvt56Av+2cOUEKE5/cfb4D49tUa45R8QHVOpYsmucg4HC/T5EzsXT2O3SQj+0xaVNJFmBA8EcL0vjrks+hE6mRjGjeKIRSWawIvsX6eCrqJTugA6x+xT0KZ1M5AUqMuOnnV5NATuaUtNJH4hc2aYAgMJWutheZaZmt3cqEWppEd4o8GJB4n8qcoM4jQ0wIe0307vgbiviklv//7PVG/A+jaZSdDQRQ8nCj9KIrVYeXnnPyB46czpt5+ymreyiSUSnEz57eYvzyuvIMXAUp0gsSw0lbQpcjj4f9n4uOxXT+qEVHYfhDbi1MUsd+0lpDg2nNxeFaGI7ZY1/ok424U4eB+biY8Cr25U+W57U76nDBU1z0cXpN6weKOmojKHrQP3Tidj7h5CjN+F79A2katRkv+Ir4v/sivefCPQUMXOE4tPz3f700GLUemtmH08+8TVPX3y2U9uUkJSFgJmQ1gf5JqZZR41m5qIP02kNStmbhZqxy+BiPN5Mck=",
+    "scriptPublicKey": "MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAkg+AjfEcVuyhO2AkqusNqE/9CDEaAY+hV0TwIOR+x2ZEAZhzDBkA2KP3JBGCLylwIqhr48efw3OA4Iz1gBsVWVRIr861aLEomEp2hf0tbTBk/B4tF2CzKbErRPxzHQgmdoIYP1XJRTZb5MT/I9nYhHmk0eBmLhHeMjgWf8M2U6+cBNfCda6z/6iWpbCVXxp7zkVwfqdsQ0AgR+OTonbsJ8EUsO5QAvt+I2X8QcPMZc13a2n69B+jkVFDnrldFmqKfw2nRhzFJsStHNb8xNtn8As/vjmU+zCkcPZckpnuafF99CP/3BuiQoSP6EkRPIgiyTOqWL62FWnA4sUBqyJ1M/MwQR87SFTAnRUCnWAKCnOlPlEC6KYhj8O3AFslv6Ce4ux1AgFQQwp5t0Ps02RQNeUj/cRnrdJPo7UEZTQ+yEA7W4AbZgq1kJA0MjpKF+JZ0sVdwlD4e5Y9LbLF/armT/nEm3T8irQv9ZB70qDL4bidKT7z6wCrUHLcLq+TsaKjhxj+up24pXoEjqSenUjWPKr3shO6yDac4XoTvX7OCvpwh+Y7ODlIHfb1JdPQkR2wVxtYqJmP6/HkG6MOmimV1bwIfR71/CHJ5lLVizKiL1Ef2LlbFoDza6Opbw1pz4H+S5qOo0Mt8LvLNsGCIbD1SZwuBch3PeUc4wci2gCayksCAwEAAQ==",
+    "packages": [],
+    "allowEval": false,
+    "allowUrls": [],
+    "enableInSearch": false,
+    "enableInHome": false,
+    "enableInShorts": false,
+    "changelog": {
+      "1": [
+        "Initial release: recognizes direct HTTP(S) links ending in common video, audio, HLS and DASH extensions."
+      ]
+    },
+    "_tags": [
+      "unofficial",
+      "working"
+    ],
+    "_feeds": {
+      "commits": "https://github.com/Lauri-Nomme/grayjay-direct-url/commits/main.atom"
+    },
+    "_installUrl": "https://lauri-nomme.github.io/grayjay-direct-url/DirectUrlConfig.json"
+  },
+  {
     "_tags": [
       "unofficial",
       "untested"
