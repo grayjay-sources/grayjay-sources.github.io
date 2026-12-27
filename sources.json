@@ -6167,8 +6167,8 @@
     "authorUrl": "https://futo.tech",
     "sourceUrl": "https://plugins.grayjay.app/Patreon/PatreonConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/patreon",
-    "scriptUrl": "./PatreonScript.34fc99937a9b562fbc83ed704e124cafea0eae3544dae1c4b36b165adb28b64f.js",
-    "version": 31,
+    "scriptUrl": "./PatreonScript.4fa5cd230b6a1024340fd3886d3fe1e7ca0a1fafd7368d8293bc6328f9e1dcbe.js",
+    "version": 32,
     "iconUrl": "./patreon_logo.6f96cee9a473942c229f5f22706ec335830de40c603f4a60dfc24a99dc15e884.png",
     "id": "aac9e9f0-24b5-11ee-be56-0242ac120002",
     "packages": [
@@ -6186,7 +6186,7 @@
       "working",
       "paid content"
     ],
-    "scriptSignature": "IaqmWFOtgImWW/joKaBBKVBTzolrzLxurW7NfU+m2hYCiKAaozwp22jI/W5s+ZXH+lK5mhnj2WjjX2qBZiDCtrhVdxlOHVWwOYwH9OrjuhSJ5W9YrmGavK1Wts4Ib2p3ZLKQpSYfLLAtw3EsfSqDHdCpzQlqTcee5SB1bwdNSCszMLWKvnwx6uffBW/xbm4Q/NXmglOHpRoEqiJxtk+ctOKkkiHkhWmzWedqA6DgY+cxx+mjncojxJKva2urWzGQNOX+spcXpBJJopowh7/5ooJGs440h4NLy6hQOIUmWm2LhpCEARYiiVdK4UQ3casFg8kCtC2W5ftPrv1nE9zMiQ==",
+    "scriptSignature": "VyPg9qTplqfK+Ao9FvuMdr+hfqLC+E6h4Pcoitb9Ks0HGC21JrbseY5etpwPNni5enKwO48oj9aSrF8nnSuKzhCcaHC/oxhiHz7V/5bFrYwrF73gtRZp7O49JZkTom42kjsDOSOJYbWPN+wS4tBRiOVLfFHTFGKQYb+chg2hsJLLS49wyu9Qzw4tsbr8APu0TaYz5phu6H4BagXpyj8tWSnMQVvAJAf54BR7UicZUkajPUuSPhrkrqROvtEZNHMlPqU18CXygL5Vpu43da5z/ePbKGBeNNYoOaofpCv7PGd1+93/1AQ2ylDVJUnUVw5zj5/42pSpr8MvIRz/O6GuRQ==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/patreon/-/commits/master?format=atom"
@@ -6205,11 +6205,57 @@
     ],
     "settings": [
       {
+        "variable": "contentHeader",
+        "name": "Content",
+        "description": "Settings for posts in every list: Home, channels, search and playlists.",
+        "type": "Header"
+      },
+      {
         "variable": "hideUnpaidContent",
         "name": "Hide unpaid content",
         "description": "Hides content you do not have access for due to missing payment",
         "type": "Boolean",
         "default": "false"
+      },
+      {
+        "variable": "homeHeader",
+        "name": "Home",
+        "description": "Settings for the Home feed.",
+        "type": "Header"
+      },
+      {
+        "variable": "homeShowFollowedPosts",
+        "name": "Show posts from followed creators",
+        "description": "When off, Home shows only recommended posts, starting on the first page. With recommended posts also off, Home is empty.",
+        "type": "Boolean",
+        "default": "true"
+      },
+      {
+        "variable": "homeShowRecommendations",
+        "name": "Show recommended posts",
+        "description": "Adds posts Patreon recommends from creators you don't follow to Home, after the followed posts of each page from the second page on. Sends extra requests while scrolling.",
+        "type": "Boolean",
+        "default": "false"
+      },
+      {
+        "variable": "postHeader",
+        "name": "Post page",
+        "description": "Settings for the page of a single post.",
+        "type": "Header"
+      },
+      {
+        "variable": "enableComments",
+        "name": "Enable comments",
+        "description": "Loads the comments of a post. When off, no comments are shown and no comment requests are sent.",
+        "type": "Boolean",
+        "default": "true"
+      },
+      {
+        "variable": "enableRecommendations",
+        "name": "Enable recommendations",
+        "description": "Loads other posts from the same creator below a post. When off, no recommendations are shown and no recommendation requests are sent.",
+        "type": "Boolean",
+        "default": "true"
       },
       {
         "variable": "playlistsHeader",
@@ -6260,6 +6306,13 @@
       }
     ],
     "changelog": {
+      "32": [
+        "Feature: New setting to show recommended posts from creators you don't follow in Home, after your followed posts from the second page on (off by default);",
+        "Feature: New setting to hide posts from followed creators in Home;",
+        "Feature: New settings to turn off comments and recommendations on a post's page;",
+        "Feature: Captions on Patreon-hosted videos when the creator has them turned on;",
+        "Improvement: Recommendations on a post are sorted from newest to oldest;"
+      ],
       "31": [
         "Fix: Home showing no posts;",
         "Fix: Video and audio post links without a title in the URL (patreon.com/posts/<id>) not opening;",
@@ -9989,8 +10042,8 @@
     "authorUrl": "https://futo.org",
     "sourceUrl": "https://plugins.grayjay.app/Youtube/YoutubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/youtube",
-    "scriptUrl": "./YoutubeScript.101edcce0136472f327424bada55f64584f1dde67c7d2d75e84313d7350afa95.js",
-    "version": 383,
+    "scriptUrl": "./YoutubeScript.dd0ab098b4647123e1e930eff18c9d62e36b125645179d74dcf40bf4aa064859.js",
+    "version": 384,
     "iconUrl": "./youtube.4777b7ac11928da8f2171ca47b3ed1bc38058d862e211116cf0db5ca32db7ec8.png",
     "id": "35ae969a-a7db-11ed-afa1-0242ac120002",
     "packages": [
@@ -10028,7 +10081,7 @@
       "maintained",
       "working"
     ],
-    "scriptSignature": "bNy2jdYEUa3G3SdtVRO94SNHIkmSPC6FrTHhmIkbOfo+pJF87NT/YBN1EHpP+iRiTrxTyO3IndtQWC7lXcZm4tWKxHF+tGrAcgW8MipPTIrgqG8UbXagqITBqD2IwbUHLvIlFl2BtEjxw3ELzg/q3iRdZivRiGGrEu51+ut+6zoVo2FYFJew7iQSMb84rGyn8z7qesZCIdKzKB1RbMnCk1C50gfzyghqUtmgE+T1si2a/IQ7XaaLjEVcyHBQsv/ohvgFXafc73V158KhQx6QK1FuktFvLqJtsWsVAz6+WYqHaqxx9Ydr/jsWZYd7T6ATzviUfzOPFe78RjIN6+RrHQ==",
+    "scriptSignature": "d+QAp5/w3pn4FhXRH+vO9ZHzqGU/l0+IQH5mJBG7JMepFLOtGwJ4MXEFoXBD2v12nr5cJ5VejmoXaSaRoD9A1yb4VwSTw8H6yq8aw8Sr8ZJaRWd0y/8DAUyXIzftanyhQsLSg9z6hKQLFnEFVrrdj4n+ge72CrriF7B6H5BUuQViAlRu6+ZkDXpReScY3uUSlpGvLuTDKEdLDcw7+mkR5hNPuW8Jjuoirysu4JM9O9H5xi4xw6PeAc8gJb8WVvm2AUquMEYKGQO5lSmBjD2U38plrX688F/JLGImnld/JJa/1C1I3CVBzNn3XmCJSXmxeyRYlFFlKf8GAQrcbCi+/g==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "_feeds": {
       "commits": "https://gitlab.futo.org/videostreaming/plugins/youtube/-/commits/master?format=atom"
@@ -10509,6 +10562,11 @@
     },
     "primaryClaimFieldType": 1,
     "changelog": {
+      "384": [
+        "Improvement: Peek channel now filters shorts out by default",
+        "Fix: Alternative date location for logged in users on video details",
+        "Fix: Peek channel fix where some dates might be wrong"
+      ],
       "383": [
         "Fix: Prevent video playback errors when different YouTube player versions are loaded"
       ],
@@ -11012,11 +11070,11 @@
     "platformUrl": "https://youtube.com",
     "sourceUrl": "https://plugins.grayjay.app/YoutubeUnstable/YoutubeConfig.json",
     "repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/youtube",
-    "scriptUrl": "./YoutubeScript.101edcce0136472f327424bada55f64584f1dde67c7d2d75e84313d7350afa95.js",
-    "version": 383,
+    "scriptUrl": "./YoutubeScript.dd0ab098b4647123e1e930eff18c9d62e36b125645179d74dcf40bf4aa064859.js",
+    "version": 384,
     "iconUrl": "./youtubeAlt.4f5ee601b7e80d57496fa225c0208eea31d3b7d0c3fbe41247202692355b6937.png",
     "id": "35ae969a-a7db-11ed-afa1-0242ac120003",
-    "scriptSignature": "bNy2jdYEUa3G3SdtVRO94SNHIkmSPC6FrTHhmIkbOfo+pJF87NT/YBN1EHpP+iRiTrxTyO3IndtQWC7lXcZm4tWKxHF+tGrAcgW8MipPTIrgqG8UbXagqITBqD2IwbUHLvIlFl2BtEjxw3ELzg/q3iRdZivRiGGrEu51+ut+6zoVo2FYFJew7iQSMb84rGyn8z7qesZCIdKzKB1RbMnCk1C50gfzyghqUtmgE+T1si2a/IQ7XaaLjEVcyHBQsv/ohvgFXafc73V158KhQx6QK1FuktFvLqJtsWsVAz6+WYqHaqxx9Ydr/jsWZYd7T6ATzviUfzOPFe78RjIN6+RrHQ==",
+    "scriptSignature": "d+QAp5/w3pn4FhXRH+vO9ZHzqGU/l0+IQH5mJBG7JMepFLOtGwJ4MXEFoXBD2v12nr5cJ5VejmoXaSaRoD9A1yb4VwSTw8H6yq8aw8Sr8ZJaRWd0y/8DAUyXIzftanyhQsLSg9z6hKQLFnEFVrrdj4n+ge72CrriF7B6H5BUuQViAlRu6+ZkDXpReScY3uUSlpGvLuTDKEdLDcw7+mkR5hNPuW8Jjuoirysu4JM9O9H5xi4xw6PeAc8gJb8WVvm2AUquMEYKGQO5lSmBjD2U38plrX688F/JLGImnld/JJa/1C1I3CVBzNn3XmCJSXmxeyRYlFFlKf8GAQrcbCi+/g==",
     "scriptPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsoFJU4AReDyUnSQI9A99UjLCwkY8OH+1o8cdtf2EjSb+fO2qmP8MGMTAvfvgmq5d2QBJE2XHRkRO3JKcTlcc1j0WlOlU8P9W272DYCeX6oYaavpKNqGKoGEuodp9wtiyNwyH46++JfpU/uIUacZbZKkHv9gIGchmNvpKYZQjFd/8pUqXGpcXZP54tGSC9PLcY+5TozZThK7Oy1+3YEf1bZ44UinRYYATbLk/wNuAfsupvlt6nxZOcJhABhdo9V+gY0FE6Ayg5+1cd1noWhnRtLF+sPdEr3z8Nt15JEK5a/524t25FMhwz8yKxlGW5qW3QLJHSUgLQncL6a1zlZ1s8QIDAQAB",
     "packages": [
       "Http",
@@ -11525,6 +11583,11 @@
     ],
     "primaryClaimFieldType": 1,
     "changelog": {
+      "384": [
+        "Improvement: Peek channel now filters shorts out by default",
+        "Fix: Alternative date location for logged in users on video details",
+        "Fix: Peek channel fix where some dates might be wrong"
+      ],
       "383": [
         "Fix: Prevent video playback errors when different YouTube player versions are loaded"
       ],
